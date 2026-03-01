@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState, useCallback } from 'react';
-import SnakeGame from '@/components/SnakeGame';
-import JetpackRun from '@/components/JetpackRun';
+import SnakeGame from '@/components/games/snake';
+import JetpackRun from '@/components/games/jetpack';
 
 type Screen = 'idle' | 'select' | 'snake' | 'jetpack';
 
